@@ -1,27 +1,27 @@
 class Undo < Formula
   desc "Savepoints and undo for your whole app: code, database and env files"
   homepage "https://undoable.pages.dev"
-  version "0.0.2"
+  version "0.0.3"
 
   on_macos do
     on_arm do
-      url "https://github.com/itsundoable/undo-cli/releases/download/v0.0.2/undo-aarch64-apple-darwin.tar.gz"
-      sha256 "d127e33d9575b79d309c16632fca0f95eae4a379d6bfc082f097db31c7a8a173"
+      url "https://github.com/itsundoable/undo-cli/releases/download/v0.0.3/undo-aarch64-apple-darwin.tar.gz"
+      sha256 "1cd54f00157e68ada2f3a79eb76bcf470f9f16e1f23d5e123924309504e2227a"
     end
     on_intel do
-      url "https://github.com/itsundoable/undo-cli/releases/download/v0.0.2/undo-x86_64-apple-darwin.tar.gz"
-      sha256 "b173a82ea61c5319546ee94e0893266599547565a6f640dc081c3789977d193c"
+      url "https://github.com/itsundoable/undo-cli/releases/download/v0.0.3/undo-x86_64-apple-darwin.tar.gz"
+      sha256 "0e79ce82420d43ce07f67870d8a9111eefc289950571cb2d1c5442ed48f90b05"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/itsundoable/undo-cli/releases/download/v0.0.2/undo-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "a7b835171b55991bcd2d45ab7979af5e5036b7988ba89cd28597e00ddfdd996f"
+      url "https://github.com/itsundoable/undo-cli/releases/download/v0.0.3/undo-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "45abb4d31886143187029d70941bcea0e84fddc66b071a349301ac16e92460c8"
     end
     on_intel do
-      url "https://github.com/itsundoable/undo-cli/releases/download/v0.0.2/undo-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "7e1dc0e9b190b7ac6c89e43d6cb61d4c2d0c0aba95342824160be88da8956a3c"
+      url "https://github.com/itsundoable/undo-cli/releases/download/v0.0.3/undo-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "749a2ea47154fd7579675ff344b6929d1f548864eaedd6ea1084cd145acb643a"
     end
   end
 
