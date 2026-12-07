@@ -1,5 +1,3 @@
-# Template. The release workflow fills in the version and checksums and pushes it to
-# itsundoable/homebrew-tap as Formula/undo.rb.
 class Undo < Formula
   desc "Savepoints and undo for your whole app: code, database and env files"
   homepage "https://undoable.pages.dev"
