@@ -1,6 +1,6 @@
 class Undo < Formula
   desc "Savepoints and undo for your whole app: code, database and env files"
-  homepage "https://undoable.pages.dev"
+  homepage "https://undoable.dev"
   version "0.2.0"
 
   on_macos do
